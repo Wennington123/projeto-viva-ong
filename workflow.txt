@@ -1,0 +1,57 @@
+🔄 Como o VIVA Funciona: Workflow Completo
+
+O ecossistema do Projeto VIVA foi desenhado para ser fluido, garantindo que a informação saia da ONG e chegue à família sem atritos. O processo é dividido em duas frentes: o Ciclo da Informação (dia a dia) e o Onboarding Sem Fricção (primeiro acesso).
+📱 O Ciclo da Informação (Fluxo Didático)
+
+Este é o caminho diário que a informação percorre dentro do nosso ecossistema:
+
+    🏢 Emissão (ONG): A equipe pedagógica acessa o Dashboard Administrativo Web.
+
+    📝 Criação: O educador cria um novo Comunicado, Relatório ou Evento.
+
+    🚀 Disparo Omnichannel: O sistema envia a mensagem automaticamente via aplicativo e, principalmente, via WhatsApp (canal prioritário das famílias).
+
+    👨‍👩‍👧‍👦 Recepção (Família): O responsável recebe a notificação no WhatsApp de forma clara e visual, podendo acessar o App VIVA através de um link direto (sem login complexo) caso queira ver mais detalhes.
+
+    💬 Interação: A família responde à mensagem, confirma presença em eventos ou tira dúvidas diretamente pelo chat.
+
+    📊 Retorno & Métricas: O sistema capta essas interações, confirmando a leitura e atualizando automaticamente os painéis da ONG com:
+
+        Taxa de retorno e leitura.
+
+        Quantidade de famílias ativas no período.
+
+        Geração de Alertas Automáticos para famílias com baixo engajamento (acionando a Busca Ativa).
+
+🔑 Fluxo de Autenticação WhatsApp-First (Onboarding)
+
+Para garantir 100% de acessibilidade e adesão por famílias com diferentes níveis de escolaridade e familiaridade tecnológica, o VIVA elimina a necessidade de download de aplicativos pesados, logins complexos ou senhas a serem decoradas. A autenticação é feita de forma invisível utilizando a API do WhatsApp.
+
+Abaixo está o fluxo de vida do primeiro acesso do usuário:
+
+1. Cadastro Inicial (Back-office)
+
+    A equipe do Instituto Água Viva cadastra os dados do aluno no Painel Administrativo.
+
+    O número de telefone (WhatsApp) do responsável é inserido como chave única de contato e atrelado ao perfil da criança no banco de dados.
+
+2. Gatilho de Ativação (Opt-in)
+O sistema suporta duas vias de entrada para a família:
+
+    Via Proativa (Automática - Principal): O sistema dispara um webhook via API para o número cadastrado com a mensagem: "Olá! Sou o Assistente VIVA. Para acompanhar o progresso do seu filho por aqui, responda SIM."
+
+    Via Smart Link (Presencial/SMS): A ONG disponibiliza um QR Code ou link curto em reuniões físicas. A URL contém um redirecionamento inteligente. Ao clicar, o WhatsApp da família é aberto com uma mensagem pré-escrita (ex: "Quero ativar o VIVA"), bastando clicar em enviar.
+
+3. Autenticação e Vinculação (Reconhecimento)
+
+    Assim que o responsável responde, o sistema intercepta a mensagem.
+
+    O back-end extrai o número de telefone do remetente e faz um cruzamento (Match) com o banco de dados.
+
+    Validando a identidade, o sistema altera o status de engajamento da família para Ativo.
+
+4. Sessão Contínua e Segura
+
+    O número de telefone validado passa a atuar como o "Token" de sessão perpétua do usuário.
+
+    O responsável ganha acesso imediato para receber comunicados interativos, imagens de resumos pedagógicos e menus de autoatendimento em um fluxo conversacional natural, eliminando totalmente as barreiras tecnológicas.
